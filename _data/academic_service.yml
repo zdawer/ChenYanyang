@@ -1,3 +1,13 @@
+program_committee:
+  conference: ICAPS 2027
+  name: 37th International Conference on Automated Planning and Scheduling
+  role: Program Committee Member
+  role_zh: 程序委员会委员
+  url: https://icaps27.icaps-conference.org/
+  logo: /assets/images/service/icaps.png
+  width: 500
+  height: 342
+
 reviewing:
   title: Invited conference reviewer
   subtitle: 多次受邀担任会议审稿人

@@ -4,6 +4,7 @@ These original files identify the conferences, society, and newspaper named in t
 
 | File | Source page | Original asset |
 | --- | --- | --- |
+| `icaps.png` | https://icaps27.icaps-conference.org/ | https://icaps27.icaps-conference.org/img/icapslogo.png |
 | `iclr.svg` | https://iclr.cc/ | https://iclr.cc/static/core/img/ICLR-logo.svg |
 | `aaai-white.png` | https://aaai.org/ | https://aaai.org/wp-content/uploads/2024/03/AAAI-Logo-Title-White.png |
 | `icra-2027.jpg` | https://2027.ieee-icra.org/ | https://2027.ieee-icra.org/wp-content/uploads/sites/4/2024/04/ICRA2027_LOGOICRA-1-scaled.jpg |
