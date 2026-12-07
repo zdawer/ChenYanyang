@@ -8,6 +8,13 @@ reviewing:
       width: 282
       height: 84
       url: https://iclr.cc/
+    - name: AAAI
+      years: "2027"
+      logo: /assets/images/service/aaai-white.png
+      width: 1000
+      height: 235
+      theme: dark
+      url: https://aaai.org/
     - name: ICRA
       years: "2027"
       logo: /assets/images/service/icra-2027.jpg

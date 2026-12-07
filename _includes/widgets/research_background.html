@@ -8,7 +8,7 @@
     <h3>Internship experience</h3>
     {% for entry in site.data.profile.internships %}
     <div class="background-entry">
-      <h4>{{ entry.name }}</h4>
+      <h4 class="internship-employer">{% if entry.logo %}<img src="{{ entry.logo | relative_url }}" alt="" width="81" height="27" loading="lazy">{% endif %}<span>{{ entry.name }}</span></h4>
       <p>{{ entry.position }}</p>
       <span class="entry-date">{{ entry.date }}</span>
     </div>
