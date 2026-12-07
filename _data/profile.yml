@@ -40,6 +40,12 @@ internships:
   date: Jun. 2025 – Oct. 2025
 
 experience:
+- name: NSFC Tianyuan Fund for Mathematics
+  logo: /assets/images/badges/nsfc-emblem.png
+  url: https://www.nsfc.gov.cn/p1/3381/2824/141478.html
+  details: 2026年度国家自然科学基金数学天元基金项目 · 产业中的关键数学问题凝练专项项目
+  position: Key participant（主要参与人） · 项目经费 20 万元（CNY 200,000）
+
 - name: National Undergraduate Innovation and Entrepreneurship Training Program
   position: Project Lead (国家级大创立项负责人)
 

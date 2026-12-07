@@ -31,7 +31,9 @@ a{color:var(--blue)}a:hover{color:#e8f7f2;text-decoration:none}a:focus-visible,b
 .award-medal{display:inline-flex;align-items:center;gap:7px;font-size:10px;letter-spacing:.8px;text-transform:uppercase;padding:4px 9px;margin-bottom:9px;border:1px solid #53666b;border-radius:3px;background:#b7c8cf12;color:#c4d4df}
 .background-entry h4>a{color:inherit}
 .internship-employer{display:flex;align-items:center;flex-wrap:wrap;gap:6px 14px}
-.internship-employer img{display:block;width:81px;height:auto;flex:none}.background-entry h4>a:hover{color:var(--accent)}
+.internship-employer img{display:block;width:81px;height:auto;flex:none}
+.research-funder{display:flex;align-items:center;gap:12px}
+.research-funder img{display:block;flex:none;width:48px;height:48px;border-radius:50%}.background-entry h4>a:hover{color:var(--accent)}
 
 .award-certificate{display:block;max-width:340px;margin-top:14px}.award-certificate img{display:block;width:100%;height:auto;border-radius:4px;border:1px solid var(--rule)}.award-certificate span{display:block;font-size:11px;margin-top:5px;color:var(--muted)}
 
