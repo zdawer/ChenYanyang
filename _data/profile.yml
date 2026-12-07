@@ -32,6 +32,11 @@ education:
   date: Sep. 2024 - Present
 # 可后续添加更多教育经历
 
+internships:
+- name: Lenovo Research
+  position: AI Development Intern (UXD Team)
+  date: Jun. 2025 – Oct. 2025
+
 experience:
 - name: National Undergraduate Innovation and Entrepreneurship Training Program
   position: Project Lead (国家级大创立项负责人)

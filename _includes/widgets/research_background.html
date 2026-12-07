@@ -3,6 +3,18 @@
  <div class="background-grid">
   <div class="background-column">
   <div class="background-block"><h3>Education</h3>{% for entry in site.data.profile.education %}<div class="background-entry"><span class="entry-date">{{ entry.date }}</span><h4>{{ entry.name }}</h4><p>{{ entry.position }}</p></div>{% endfor %}</div>
+  {% if site.data.profile.internships %}
+  <div class="background-block">
+    <h3>Internship experience</h3>
+    {% for entry in site.data.profile.internships %}
+    <div class="background-entry">
+      <h4>{{ entry.name }}</h4>
+      <p>{{ entry.position }}</p>
+      <span class="entry-date">{{ entry.date }}</span>
+    </div>
+    {% endfor %}
+  </div>
+  {% endif %}
   <div class="background-block"><h3>Research experience</h3>{% for entry in site.data.profile.experience %}<div class="background-entry"><h4>{{ entry.name }}</h4><p>{{ entry.position }}</p>{% if entry.date %}<span class="entry-date">{{ entry.date }}</span>{% endif %}</div>{% endfor %}</div>
   </div>
   <div class="background-column">
